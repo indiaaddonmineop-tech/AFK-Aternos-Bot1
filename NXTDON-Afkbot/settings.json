@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "afkbott.aternos.me",
-    "port": 63278,
+    "ip": "INDIA-MC.aternos.me",
+    "port": 49521,
     "version": "",
     "try-creative": false
   },
@@ -19,7 +19,7 @@
   },
   "utils": {
     "auto-auth": {
-      "enabled": false,
+      "enabled": true,
       "password": "chalol78"
     },
     "anti-afk": {
@@ -32,8 +32,8 @@
       "repeat-delay": 120,
       "messages": [
         "I'm a regular player",
-        "Subscribe to Slobos!",
-        "I like to play Minecraft!"
+        "Welcome to INDIA MC!",
+        "I am senpai spider!"
       ]
     },
     "chat-log": true,
