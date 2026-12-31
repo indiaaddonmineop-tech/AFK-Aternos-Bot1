@@ -14,8 +14,8 @@
   "position": {
     "enabled": true,
     "x": 0,
-    "y": 100,
-    "z": 0
+    "y": 65,
+    "z": 22
   },
   "utils": {
     "auto-auth": {
@@ -44,7 +44,7 @@
   "movement": {
     "enabled": false,
     "circle-walk": {
-      "enabled": false,
+      "enabled": true,
       "radius": 4,
       "speed": 3000
     },
